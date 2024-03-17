@@ -1,3 +1,7 @@
+Here are the features this guide is going to cover 
+1. [What is Edugate and What it used for?](#What-is-Edugate-and-What-it-used-for?)
+2. [How to login?](##How-to-login?)
+
 # What is Edugate and What it used for?
 It is a site for students that helps them see the materials they registere, in addition to submitting assignments.
 # How to login?
@@ -34,9 +38,5 @@ The students must have an email address and passwored given from the university
 > press on save changes 
 
 ![image](https://github.com/HalaSadooq22/Sotware/assets/163131202/042d80dc-320a-41bf-892a-b77d4e6e5a80)
-
-Here are the features this guide is going to cover 
-1. [
-
 
 
