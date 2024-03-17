@@ -37,7 +37,7 @@ If you want to submit a task
 
 ![image](https://github.com/HalaSadooq22/Sotware/assets/163131202/0d066ca4-20a5-458f-843b-4b63f6592058)
 
-4.  choose file or drop it in the box 
+4.  choose file or drag and drop it in the box
 
 ![image](https://github.com/HalaSadooq22/Sotware/assets/163131202/8b50e4be-d6a1-4568-b24f-ea438afc3362)
 
