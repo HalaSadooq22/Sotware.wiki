@@ -5,6 +5,9 @@ Here are the features this guide is going to cover
 
 # What is Edugate and What it used for?
 It is a site for students that helps them see the materials they registere, in addition to submitting assignments.
+
+![image](https://github.com/HalaSadooq22/Sotware/assets/163131202/3196b23e-09aa-4b4b-9211-2538db6b3f3c)
+
 # How to login?
 ## Prerequisites
 The students must have an email address and passwored given from the university 
