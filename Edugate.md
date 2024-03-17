@@ -15,7 +15,6 @@ The students must have an email address and passwored given from the university
 1. input your email and password
 
 ![image](https://github.com/HalaSadooq22/Sotware/assets/163131202/8b1132bf-cf5d-4f86-89fd-0ca96b005ea6)
-
 ![image](https://github.com/HalaSadooq22/Sotware/assets/163131202/cf4c74fe-d318-4e6f-b90e-761463896d5a)
 
 2. If you want to see the registered courses it will be there when you open the edugate 
